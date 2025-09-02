@@ -1,0 +1,63 @@
+Proceso Calculadora_Aritmetica
+    Definir opcion Como Entero;
+    Definir a, b, resultado Como Real;
+
+    opcion <- 0;
+
+    Mientras opcion <> 5 Hacer
+        Escribir "---- MENÚ ----";
+        Escribir "1. Suma";
+        Escribir "2. Resta";
+        Escribir "3. Multiplicación";
+        Escribir "4. División";
+        Escribir "5. Salir";
+        Leer opcion;
+
+        Si opcion = 1 Entonces
+            Escribir "Ingrese número 1:"; Leer a;
+            Escribir "Ingrese número 2:"; Leer b;
+            resultado <- a + b;
+            Escribir "Resultado: ", resultado;
+        SiNo
+            Si opcion = 2 Entonces
+                Escribir "Ingrese número 1:"; Leer a;
+                Escribir "Ingrese número 2:"; Leer b;
+                resultado <- a - b;
+                Escribir "Resultado: ", resultado;
+            SiNo
+                Si opcion = 3 Entonces
+                    Escribir "Ingrese número 1:"; Leer a;
+                    Escribir "Ingrese número 2:"; Leer b;
+                    resultado <- a * b;
+                    Escribir "Resultado: ", resultado;
+                SiNo
+                    Si opcion = 4 Entonces
+                        Escribir "Ingrese número 1:"; Leer a;
+                        Escribir "Ingrese número 2:"; Leer b;
+                        Si b = 0 Entonces
+                            Escribir "Error: no se puede dividir entre cero.";
+                        SiNo
+                            resultado <- a / b;
+                            Escribir "Resultado: ", resultado;
+                        FinSi
+                    SiNo
+                        Si opcion <> 5 Entonces
+                            Escribir "Opción inválida.";
+                        FinSi
+                    FinSi
+                FinSi
+            FinSi
+        FinSi
+
+        Si opcion >= 1 Y opcion <= 4 Entonces
+            Si resultado MOD 2 = 0 Entonces
+                Escribir "El número es par.";
+            SiNo
+                Escribir "El número es impar.";
+            FinSi
+        FinSi
+    FinMientras
+
+    Escribir "Saliendo de la calculadora.";
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

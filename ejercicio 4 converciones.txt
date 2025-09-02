@@ -1,0 +1,47 @@
+Proceso Conversor_Unidades
+    Definir opcion Como Entero;
+    Definir valor, convertido Como Real;
+
+    opcion <- 0;
+
+    Mientras opcion <> 5 Hacer
+        Escribir "---- MENÚ DE CONVERSIÓN ----";
+        Escribir "1. Kilómetros a Millas";
+        Escribir "2. Pulgadas a Centímetros";
+        Escribir "3. Libras a Kilogramos";
+        Escribir "4. Litros a Galones";
+        Escribir "5. Salir";
+        Leer opcion;
+
+        Si opcion = 1 Entonces
+            Escribir "Ingrese kilómetros:"; Leer valor;
+            convertido <- valor * 0.621371;
+            Escribir valor, " km = ", convertido, " millas";
+        SiNo
+            Si opcion = 2 Entonces
+                Escribir "Ingrese pulgadas:"; Leer valor;
+                convertido <- valor * 2.54;
+                Escribir valor, " in = ", convertido, " cm";
+            SiNo
+                Si opcion = 3 Entonces
+                    Escribir "Ingrese libras:"; Leer valor;
+                    convertido <- valor * 0.453592;
+                    Escribir valor, " lb = ", convertido, " kg";
+                SiNo
+                    Si opcion = 4 Entonces
+                        Escribir "Ingrese litros:"; Leer valor;
+                        convertido <- valor * 0.264172;
+                        Escribir valor, " L = ", convertido, " gal";
+                    SiNo
+                        Si opcion <> 5 Entonces
+                            Escribir "Opción inválida.";
+                        FinSi
+                    FinSi
+                FinSi
+            FinSi
+        FinSi
+    FinMientras
+
+    Escribir "Gracias por usar el conversor.";
+FinProceso
+//Código realizado en 'Pseudocode' App for Android

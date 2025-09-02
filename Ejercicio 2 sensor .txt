@@ -1,0 +1,38 @@
+Proceso Monitoreo_Sensores
+    Definir n, i Como Entero;
+    Definir temp, suma, fahrenheit Como Real;
+    Definir bajos, altos Como Entero;
+
+    Escribir "¿Cuántos sensores desea monitorear?";
+    Leer n;
+
+    suma <- 0;
+    bajos <- 0;
+    altos <- 0;
+
+    Para i <- 1 Hasta n Con Paso 1 Hacer
+        Repetir
+            Escribir "Ingrese temperatura del sensor ", i, " (0-100 °C):";
+            Leer temp;
+        Hasta Que temp >= 0 Y temp <= 100;
+
+        suma <- suma + temp;
+
+        Si temp < 20 Entonces
+            bajos <- bajos + 1;
+        FinSi
+
+        Si temp > 80 Entonces
+            altos <- altos + 1;
+        FinSi
+    FinPara
+
+    fahrenheit <- (suma * 9/5) + 32;
+
+    Escribir "Suma total en °C: ", suma;
+    Escribir "Convertido a °F: ", fahrenheit;
+    Escribir "Sensores en condición baja (<20°C): ", bajos;
+    Escribir "Sensores en condición alta (>80°C): ", altos;
+    Escribir "Sensores normales: ", (n - bajos - altos);
+FinProceso
+//Código realizado en 'Pseudocode' App for Android
